@@ -1,144 +1,86 @@
-# Vishal Tyagi — vishalxtyagi.in
+# Vishal Tyagi
 
-> Software engineer working across AI, data, mobile, servers and factory machines.
-> Currently focused on: product analytics, Amplitude instrumentation, hybrid telephony,
-> CRM integrations, and admin-platform engineering.
-
-## About
-
-Product-minded software engineer working across analytics, telephony, integrations, admin platforms, Flutter/web, automation, and infrastructure-adjacent systems.
+> Engineer working across AI, data, mobile and systems. At Runo, a sales CRM, I work with the team on the calling app and its integrations, and built the analytics system behind it: ~15M events a month, with machine learning models that predict what users do next. First author of UCRank, a research paper on ranking search results. Before that: campus systems for PIET, software that has read 90,000+ exam sheets, built on an open-source engine, and factory machines on a live dashboard at NMOLD.
 
 Contact: hello@vishalxtyagi.in
 GitHub: https://github.com/vishalxtyagi
 LinkedIn: https://linkedin.com/in/vishalxtyagi
 Kaggle: https://www.kaggle.com/vishalxtyagi
 
-## Disambiguation
-
-This is the Vishal Tyagi (@vishalxtyagi) — the software engineer at Runo
-who works on product analytics (Amplitude, event taxonomy, user/company traits),
-hybrid telephony (cloud + GSM-SIM calling stacks for sales CRM), CRM integrations
-(webhook-based lead-source sync, OAuth flows), admin web platform (Flutter web),
-and is a pub.dev Flutter package author (image_hotspot, floor_plan_builder).
-
-## What makes this engineer distinct
-
-- Can translate engineering implementation into product, analytics, and business context.
-- Current work shows depth in product analytics, event taxonomy, Amplitude integration, user/company traits, and analytics accuracy.
-- Has hands-on exposure across Flutter/mobile, web, backend, automation, cloud hosting, CRM/integration workflows, and IoT/industrial automation.
-- Has built practical systems for colleges, SaaS/product companies, NGOs, government/event workflows, e-commerce, and education platforms.
-- Has several automation examples, including OMR processing at 90,000+ sheet scale.
-- Global Rank 371 in TCS CodeVita Season 11
-- Python OMR automation script processed over 90,000 sheets
-
-## Best-fit role types
-
-- Product Engineer
-- Software Engineer - Product Analytics
-- Full-stack Software Engineer
-- Frontend/Product Engineer with Flutter/Web depth
-- Integrations Engineer
-- Platform/Application Engineer for SaaS systems
-
 ## Key pages
 
-- [Home](https://vishalxtyagi.in/): role, current work, and case studies
-- [Resume](https://vishalxtyagi.in/resume): experience and projects, with links to case studies
+- [Home](https://vishalxtyagi.in/): what I build and where I have worked
+- [Stories](https://vishalxtyagi.in/stories): what went wrong, and how it was fixed
+- [Work](https://vishalxtyagi.in/work): every project
+- [Resume](https://vishalxtyagi.in/resume): experience and projects
 - [About](https://vishalxtyagi.in/about): background and contact
 
-## Portfolio coverage
+## Stories
 
-- 158 GitHub repos verified from source code (commit history, README, code)
-- 23 named portfolio projects (5 case studies with write-ups live on site)
-- 12 skill/domain areas (see ## Skill areas below)
-
-## Projects with write-ups
-
-- [seven-integrations](https://vishalxtyagi.in/stories/seven-integrations) (story)
-- [sim-and-cloud-calls](https://vishalxtyagi.in/stories/sim-and-cloud-calls) (story)
-- [factory-machines](https://vishalxtyagi.in/stories/factory-machines) (story)
-- [product-analytics](https://vishalxtyagi.in/stories/product-analytics) (story)
-- [whatsapp-to-crm](https://vishalxtyagi.in/stories/whatsapp-to-crm) (story)
+- [To check a machine, you had to walk to it](https://vishalxtyagi.in/stories/factory-machines): In a factory, a machine knows exactly how it's doing. It just couldn't tell anyone who wasn't standing next to it.
+- [We had paying clients. It still didn't work.](https://vishalxtyagi.in/stories/haloyte): Friends from college were starting a company, and I said yes. We cold-called schools, travelled to pitch to them, and changed the plan more than once. Clients came. But by then we were two companies in one.
+- [We were counting ourselves as customers](https://vishalxtyagi.in/stories/product-analytics): The dashboards looked busy. But some of those customers were us, testing. And some had tapped once and been counted twice. Before asking what the numbers said, I had to fix who was in them.
+- [Seven systems. We kept building the same window.](https://vishalxtyagi.in/stories/seven-integrations): A sales team's leads sit in Zoho, HubSpot, Facebook and more. Each one connected to our CRM through its own window, built its own way. I looked for the part that was really the same.
+- [Two ways to call, and you had to pick one](https://vishalxtyagi.in/stories/sim-and-cloud-calls): The app could call from your SIM or through the cloud, never both. The buttons were easy. The hard part was one yes-or-no question that the whole app had been built on.
+- [The deal was on the screen. The system couldn't see it.](https://vishalxtyagi.in/stories/whatsapp-to-crm): Salespeople close deals in WhatsApp, and none of it reached our CRM. WhatsApp offers no way to ask for those chats. So I built an extension that reads what the rep's own browser already holds.
+- [It was wrong in five ways. It only told me about one.](https://vishalxtyagi.in/stories/all-green-all-wrong): A customer back from the dead. A model that cheated. A morning when every light was green and every number was old.
+- [The app crashed when we closed something that wasn't open](https://vishalxtyagi.in/stories/closing-crashed-the-app): Closing. Not opening. The cause was in a plugin, inside code none of us had written.
+- [90,000 exam papers, and none of them were straight](https://vishalxtyagi.in/stories/ninety-thousand-sheets): Skewed scans, smudges, answers half rubbed out. Someone's marks depended on reading them right.
+- [My old work computer has one job now](https://vishalxtyagi.in/stories/one-old-desktop): It ran out of memory and killed the window I was typing in. Twice. So I gave it a wall, and then I took away its screen.
+- [The newest paper was the worst answer](https://vishalxtyagi.in/stories/the-newest-paper): We wrote a paper about finding papers. One of our own ideas came last.
+- [The question that got two different answers](https://vishalxtyagi.in/stories/two-then-three): Same question, same data. First it said 2, then it said 3. I fixed it. Then I read two better fixes.
 
 ## Projects
 
-- [One setup window for seven integrations](https://vishalxtyagi.in/stories/seven-integrations): Every system had its own setup window, with its own checks and errors. The shared part is now written once, and each integration adds only its fields and what gets sent.
-- [Blockchain NGO Donation Tracking](https://vishalxtyagi.in/work/blockchain-ngo-donations): Built an Ethereum-based donation tracking prototype at a nonprofit: lifecycle states on-chain, receipt hashes for auditability, MetaMask-signed attestations, without the platform holding custodial keys.
-- [Crickiaa](https://vishalxtyagi.in/work/crickiaa): Flutter UI for a gully cricket match management app: OTP-based login, match listing, team creation, and batting/bowling stats screens. Took a Figma-exported scaffold to a working app: OTP auth integration, SVG iconography and a fixed Android build.
-- [E-commerce Price & Catalog Sync](https://vishalxtyagi.in/work/enthral-price-automation): Automated supplier catalog extraction and price-drift detection for an electronics e-commerce store. Margin rules and outlier thresholds produce OpenCart import manifests instead of manual daily price checks.
+- [autobiography](https://vishalxtyagi.in/work/autobiography): The system behind this website. A made-up chart about my own work once sat on my homepage, so I wrote a check that looks for claims I can't back up.
+- [Blockchain NGO Donation Tracking](https://vishalxtyagi.in/work/blockchain-ngo-donations): Donors had no easy way to check what an NGO received and paid out. I wrote Ethereum smart contracts that record each donation and payout, and a web app for donors and NGOs on top. It ran on a test network.
+- [Crickiaa](https://vishalxtyagi.in/work/crickiaa): Flutter UI for a gully cricket match management app: OTP-based login, match listing, team creation, and batting/bowling stats screens. The screens came from a Figma export; I fixed the icons, the text rendering and the Android build. It shows sample data and has no backend.
+- [Daily product analytics system](https://vishalxtyagi.in/work/daily-analytics-system): A daily system that turns more than 100 million app events into reports, with models that predict what a user does next and which customers are going quiet. It runs on one old desktop.
+- [E-commerce Price & Catalog Sync](https://vishalxtyagi.in/work/enthral-price-automation): An electronics store checked supplier prices by hand every day. I built a tool that compares the supplier's list with the shop's catalogue, works out the new prices with the shop's margin, and marks everything that changed.
 - [floor_plan_builder, a Flutter package](https://vishalxtyagi.in/work/floor-plan-builder): Flutter package for rendering interactive restaurant/venue floor plans from a JSON table list: shapes, availability colors, pinch-to-zoom, and onTableTap callbacks.
-- [Hopfield Network Visualization](https://vishalxtyagi.in/work/hopfield-network-visualization): Two Jupyter notebooks exploring Hopfield networks: a basic 2-neuron energy landscape demo and an advanced 5x5 grid showing pattern storage and noisy-input recovery with animation. Built with AI assistance while learning the concepts.
+- [Hopfield Network Visualization](https://vishalxtyagi.in/work/hopfield-network-visualization): Two Jupyter notebooks exploring Hopfield networks: a basic 2-neuron energy landscape demo and an advanced 5x5 grid showing pattern storage and noisy-input recovery with animation.
 - [HTML Content Translator](https://vishalxtyagi.in/work/html-content-translator): Python utility that walks an HTML DOM with BeautifulSoup, translates visible text nodes (EN→HI), and leaves tags, attributes, and script/style alone.
-- [Hybrid Telephony Workflows](https://vishalxtyagi.in/stories/sim-and-cloud-calls): Runo already supported SIM-based call tracking and Airtel IQ cloud telephony, but never together; an account got one or the other. This work unified both into one account-level capability, usable simultaneously in the same app.
 - [image_hotspot, a Flutter package](https://vishalxtyagi.in/work/flutter-image-hotspot): Published a Flutter package for defining interactive, clickable hotspot areas on images, useful for floor plans, diagrams, and annotated photos.
-- [Laravel Queue Worker on Shared Hosting](https://vishalxtyagi.in/work/laravel-queue-shared-hosting): A small Node.js process manager that spawns and restarts Laravel's queue worker on shared hosting where Supervisor/systemd are unavailable.
-- [Manufacturing Inventory Platform Rebuild](https://vishalxtyagi.in/work/nmold-inventory-redevelopment): Rebuilt NMOLD's own inventory tooling from a rigid monolith to Flutter clients over Express/MongoDB, with Node-RED/OPC UA bridging Siemens and Delta PLC telemetry into the same operational picture.
+- [Laravel Queue Worker on Shared Hosting](https://vishalxtyagi.in/work/laravel-queue-shared-hosting): Shared hosting has no Supervisor or systemd, so Laravel's queue worker dies and stays dead. I wrote a Node.js process manager that starts the worker and restarts it whenever it exits, so queued jobs keep running.
+- [Manufacturing Inventory Platform Rebuild](https://vishalxtyagi.in/work/nmold-inventory-redevelopment): NMOLD's inventory ran on a rigid legacy stack: new product attributes needed schema migrations, operators typed counts by hand, and machine data never left the factory network. I led the rebuild in Flutter, Express and MongoDB and bridged the plant's PLCs into it. Live at one site.
 - [My Dua App](https://vishalxtyagi.in/work/my-dua-app): Flutter redesign of an existing Islamic app. It consumes a live WordPress REST API for dua/dhikr content, schedules device-local adhan alarms per prayer time (geolocation-based), and streams audio via a persistent bottom-nav player.
 - [No-Code ML Environment](https://vishalxtyagi.in/work/no-code-ml): Flask app that wraps common supervised-learning pipelines behind a UI: CSV upload, column picker, sklearn regressors or Keras LSTM, then MAE/MSE/RMSE plus a prediction plot.
-- [OMR Sheet Automation](https://vishalxtyagi.in/work/omr-sheet-automation): Built a staged, fault-tolerant Python OMR pipeline that processed over 90,000 physical examination forms.
-- [PHP Ghost Wall](https://vishalxtyagi.in/work/php-ghost-wall): Composer package for Laravel that hash-checks a monitored file on every boot, POSTs a tamper alert if it changed, and phones home with server metadata. Built for shared hosting without CI file watchers.
-- [PIET Quest Exam Portal](https://vishalxtyagi.in/work/piet-quest-portal): Built PIET Quest, the college's examination portal with per-session question/option permutation, focus-loss integrity signals, and bulk question-bank ingestion for faculty.
-- [Product analytics](https://vishalxtyagi.in/stories/product-analytics): One layer every app event passes through. It drops repeats, keeps test data apart and reports what it dropped. About 15M events a month.
-- [RAG Document Chatbot](https://vishalxtyagi.in/work/rag-document-chatbot): Retrieval-augmented chatbot over PDF docs: embed with a hosted model, retrieve top chunks, answer with an LLM constrained to that context. Flask UI, and a clear path from one shared index to per-user indexes.
+- [OMR Sheet Automation](https://vishalxtyagi.in/work/omr-sheet-automation): Exam answer sheets were checked by hand. I built the software people use to read them, on top of OMRChecker, an open-source reading engine. It has processed more than 90,000 sheets.
+- [One setup window for seven integrations](https://vishalxtyagi.in/work/runo-admin-web-migration): Connecting Zoho, HubSpot, Facebook and other systems to the CRM used to work differently each time. I rebuilt the setup as one shared window, used by seven integrations.
+- [PHP Ghost Wall](https://vishalxtyagi.in/work/php-ghost-wall): On shared hosting nothing notices when a deployed file is quietly changed. I published a Composer package that hash-checks a monitored file on every Laravel boot and sends a tamper alert, with server details, the moment it differs.
+- [PIET Quest Exam Portal](https://vishalxtyagi.in/work/piet-quest-portal): Campus exams ran side by side in shared labs, where one screen was easy to copy from. I built PIET Quest, the college's exam portal: questions come in a random order, the portal notices when a student leaves the exam window, and faculty load question banks from a file.
+- [postmortem](https://vishalxtyagi.in/work/postmortem): Runs a command, watches it and everything it starts, and saves the evidence when something crashes, freezes or uses too much memory. No need to make it crash again.
+- [Product analytics](https://vishalxtyagi.in/work/runo-product-analytics): Our own tests were counted as customers, and one tap could count twice. Every event now goes through one layer that drops repeats, keeps tests apart, and reports what it dropped. About 15M events a month.
+- [RAG Document Chatbot](https://vishalxtyagi.in/work/rag-document-chatbot): A chatbot over a set of PDFs. It finds the passages closest to a question and asks a language model to answer from them. A Flask app built with LlamaIndex.
 - [Real-time Location Tracker](https://vishalxtyagi.in/work/real-time-location-tracker): Browser GPS sharing over Socket.IO: every connected client broadcasts coordinates; a shared Leaflet map shows live markers with device popups and auto-fit bounds.
+- [RightHost](https://vishalxtyagi.in/work/righthost): Right-click any folder on Windows and it opens as a live local website. Right-click a file and it opens on your phone. One 2 MB program written in Rust, with no account and no cloud.
 - [Schema-Driven School CRUD GUI](https://vishalxtyagi.in/work/schema-driven-school-crud): A desktop GUI that introspects a SQLite schema at runtime and generates navigation, CRUD forms and tables from it: a compact low-code engine instead of hand-built screens.
 - [School CMS on Shared Hosting](https://vishalxtyagi.in/work/gmssss-laravel-school-website): Production school CMS: Laravel 11 and Filament v3 with RBAC, galleries, announcements, webhook auto-deploy, and php-ghost-wall integrity checks on shared hosting.
-- [Smart Irrigation IoT](https://vishalxtyagi.in/work/smart-irrigation-iot): Built a soil/climate irrigation setup: NodeMCU sensors publish to Firebase, a Flutter dashboard visualizes the stream, and an SVM model drives pump actuation with hard edge cutoffs if the cloud path stalls.
-- [WhatsApp Web CRM Sidecar](https://vishalxtyagi.in/stories/whatsapp-to-crm): Built a Manifest V3 Chrome extension that syncs WhatsApp Web conversations into a CRM by resolving the app's own internal module stores at runtime, and pages chat history without ever changing the chat a rep is looking at.
-
-## Skill areas
-
-- **ai ml and nlp** — Scikit-learn, HuggingFace sentence-transformers, LlamaIndex RAG, TensorFlow.js, OpenAI Whisper, and NLP chatbots across academic and portfolio projects
-- **analytics and product data** — Amplitude instrumentation, event taxonomy design, user/company traits, funnel and retention tracking — primary Runo production work
-- **automation and data processing** — Selenium, OMR sheet processing at 90k+ scale, OCR, ETL pipelines, bulk data workflows, and PDF generation
-- **backend and web** — Node.js, Laravel, Django, Flask, Next.js — REST APIs, webhooks, full-stack web apps, and backend services across multiple stacks
-- **blockchain** — Solidity, Ethereum, Truffle, Web3.js, Web3.py — donation transparency and on-chain workflow projects
-- **cloud devops and infra** — Linux, Docker, AWS, GCP, DigitalOcean, Alibaba Cloud — server deployment and hosting across projects
-- **databases and storage** — SQLite, MySQL, PostgreSQL, MongoDB, Hive, and Appwrite across projects and production systems
-- **frontend and mobile** — Flutter, Flutter Web, React, and responsive admin dashboard development across mobile and web
-- **integrations** — Facebook/Meta, WABA, OAuth, HubSpot, Zoho, Salesforce, and payment gateway integrations for SaaS CRM workflows
-- **iot and industrial** — NodeMCU, Arduino, Raspberry Pi, Siemens/Delta PLCs, and OPC UA — IoT sensors and industrial automation
-- **languages** — Core programming languages: Dart, Python, JavaScript/TypeScript, PHP, SQL, Bash, and Java
-- **telephony and crm** — Hybrid cloud/GSM telephony, virtual number assignment, call analytics, and CRM data configuration at Runo
+- [Scout](https://vishalxtyagi.in/work/scout): Reads a Flutter app when it is built and lists what each kind of user can do, so an AI assistant can ask one question and skip reading dozens of files.
+- [SIM and cloud calling in one account](https://vishalxtyagi.in/work/runo-hybrid-telephony): The app could call from a SIM or through the cloud, but an account had to pick one. Now both work side by side, and logs, reports and exports can be split by either.
+- [Smart Irrigation IoT](https://vishalxtyagi.in/work/smart-irrigation-iot): A college project. A small board sends soil moisture, temperature and humidity to a Flutter app. A small model suggests whether to water, and a person switches the sprinkler on or off in the app.
+- [TickSync](https://vishalxtyagi.in/work/ticksync): A small library that gives an app the server's time, so changing the clock on a phone can't buy extra exam time or an old price. The same API in 7 languages.
+- [UCRank: ranking research papers](https://vishalxtyagi.in/work/ucrank): A research paper written with four co-authors. UCRank orders search results by meaning, citations and how recent they are, and needs no labelled training data.
+- [WhatsApp-to-CRM browser extension](https://vishalxtyagi.in/work/runo-whatsapp-crm-sidecar): Salespeople work in WhatsApp, and none of it reached their CRM. This Chrome extension saves those chats in the background, without touching the one on the screen.
 
 ## Career
 
-- **Software Engineer, Runo** — Product engineering on a sales CRM: the admin integrations platform, product analytics, hybrid calling, a WhatsApp Web extension, and the daily call-analytics pipeline.
-- **Mobile Application Developer, NMOLD (OPC) Private Limited** — Part-time during the last three semesters of my B.Tech: rebuilt NMOLD's inventory system and connected its factory machines to it.
-- **Campus Software Developer, Panipat Institute of Engineering & Technology** — Paid, part-time during my B.Tech. As the college's only developer I built and ran its exam, feedback, ticketing and bus-tracking systems, and kept them running until I graduated.
+- **Software Engineer, Runo** — On a sales CRM, I work with the team across the product: saving reps' WhatsApp chats into the CRM, integrations, SIM and cloud calling, and the analytics system behind it.
+- **Co-Founder, Haloyte** — A software company started with friends, selling software to schools and colleges. We built the product and went out to pitch it.
+- **Full Stack Developer, NMOLD** — Part-time: rebuilt a manufacturer's inventory system and connected its factory machines to it.
+- **Full Stack Developer, PIET** — Part-time: built and ran PIET's exam, feedback, ticketing and bus-tracking systems.
 
 ## Freelance (grouped by kind of work; client names left out)
 
-- **Automation and AI** — A Python OMR reader that processed more than 90,000 exam sheets, plus Jenkins and Terraform work. Supplier price scraping and margin-based price updates for an OpenCart store. A chatbot over product documentation on AWS Lightsail, and a scraper for NGO details.
+- **Automation and AI** — Software that has read more than 90,000 exam sheets, built on an open-source engine, plus Jenkins and Terraform work. Supplier price scraping and margin-based price updates for an OpenCart store. A chatbot over product documentation on AWS Lightsail, and a scraper for NGO details.
 - **Blockchain** — A blockchain donation tracker for an NGO, an OCR answer-sheet checker, and client websites and hosting.
 - **Products for startups** — A job portal and equipment marketplace for the construction industry. A hospital management system, built with a student team. A social platform where students track and share achievements. The frontend website for a milk-delivery startup.
 - **Sites and portals** — An exam module in Laravel for a civil-services coaching institute. A quiz portal for intern certification, and updates to the company website. Upkeep of a legacy CodeIgniter property listing site, and a Node.js information portal. Fixes and improvements to a company website.
 - **Mobile apps** — A Flutter redesign of a prayer app for Ramadan, with audio playback. An Android news app, plus a rentals platform and a classifieds website.
 - **Hosting and operations** — Plesk servers, DNS and security, including honeypots, across a web agency's hosting. Hosting for a news website, including its move to AWS Lightsail. Recovering client sites from backups, then hosting, DNS and email.
 
-## GitHub orgs
+## Skills
 
-- **flexiblecampus** — Education-platform org (PIET context) — Laravel/Filament starter kit for campus admin workflows
-- **haloyte** — Startup org — Flutter mobile app (sarvdharm) and supporting infrastructure repos; early-stage product work across mobile and DevOps
-- **vishalxtyagi** — Personal GitHub account — 123 repos spanning college projects, freelance client work, open-source packages, and product prototypes across PHP/Laravel, Flutter, Python, and Node.js
-- **wirecept** — Product-company org — contributions to Manifest (open-source manufacturing ERP for factory floors), CloudPilot serverless infra, and a shared Flutter core package
-- **yespiet** — YesPIET — GitHub org for the PIET (Panipat Institute of Engineering & Technology) systems Vishal built as the college's part-time software developer: campus management portals, event registration systems, and student-facing tools
+Flutter, Dart, TypeScript, JavaScript, Node.js, Express, Python, PyTorch, DuckDB, Rust, MongoDB, SQL, Laravel, Linux, Chrome extensions, AWS
 
-## Repo domain clusters
-
-- **AI / ML / Data Automation** — 27 repos across OMR sheet automation, fraud detection, NLP chatbots, IoT prediction, and bulk data workflows — spans academic projects to production tools
-- **Business / SaaS / Inventory / Finance** — 21 repos spanning inventory management, money-manager apps, and SaaS prototypes — mix of shipped client software and product experiments
-- **Campus / Education Operations** — 33 repos across gate-pass systems, bus-route trackers, student portals, and campus admin tools — the largest single domain cluster
-- **Events / Registration / Ticketing** — 12 repos for live events: marathon ticketing, cultural-fest portals, convocation check-in, and award-show registration — most shipped for real events
-- **Infrastructure / DevOps / Tooling** — 15 repos for server provisioning, CI/CD, Docker deployments, and developer tooling across personal and startup (Haloyte, Wirecept) contexts
-- **Learning / Utilities / Experiments** — 12 repos of FreeCodeCamp projects, LeetCode solutions, and short utility scripts — low-signal for a portfolio but part of the full commit history
-- **Mobile / Flutter Apps and Packages** — 16 Flutter repos including a pub.dev package, a prayer-times app, a real-time location tracker, and a sports-score feed
-- **Unclear / Low-Signal Repo** — 21 repos with minimal commits or unclear purpose — test scaffolds, renamed forks, and archived stubs that don't represent active work
-- **Websites / CMS / Client Delivery** — 24 repos — PHP/Laravel client sites, CMS deployments, and brand microsites delivered for schools, NGOs, and small businesses
-
-## Credentials
-
-- TCS CodeVita Season 11 — Global Rank 371
-- B.Tech — PIET
-
-This file is regenerated by automation/sync.py from Tier 2 sources.
+This file is regenerated by automation/sync.py from the site's own content.
