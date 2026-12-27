@@ -1,6 +1,5 @@
 /* TEAM */
 Developer, Designer: Vishal Tyagi
-Location: Hyderabad, Telangana, India
 GitHub: github.com/vishalxtyagi
 LinkedIn: linkedin.com/in/vishalxtyagi
 Kaggle: kaggle.com/vishalxtyagi
@@ -11,13 +10,12 @@ Built with Astro, Tailwind CSS, and MDX.
 Hosted on GitHub Pages.
 
 /* SITE */
-Last update: 2026-10-04
+Last update: 2026-12-28
 Language: English
 Doctype: HTML5
 Standards: schema.org, llms.txt spec
 
 /* IDENTITY */
-Software engineer focused on product analytics (Amplitude),
-hybrid telephony (cloud + GSM-SIM calling), and CRM integrations.
+Engineer working across AI, data, mobile, servers and factory machines.
 Flutter pub.dev package author. B.Tech IT (AI & Data Science).
-Not the Bollywood singer, not the politician — a software engineer from Hyderabad.
+Not the Bollywood singer, not the politician — the software engineer, @vishalxtyagi.

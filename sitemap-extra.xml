@@ -2,4 +2,5 @@
 <!-- Indexed pages the generated sitemap filters out (astro.config.mjs drops /for/*). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://vishalxtyagi.in/for/ai</loc></url>
+  <url><loc>https://vishalxtyagi.in/for/robotics</loc></url>
 </urlset>

@@ -1,8 +1,9 @@
 {
-  "whatsapp-crm-sidecar-architecture": "4bc1d835e188d8bf",
-  "admin-web-migration-architecture": "3293d8922be8773e",
-  "product-analytics-architecture": "a3b25b980a23b49c",
-  "hybrid-telephony-architecture": "4bfb68e2b06d77e0",
-  "nmold-plc-telemetry-architecture": "97d5692b63d8e0b5",
-  "default": "3507a66143739878"
+  "whatsapp-to-crm": "ffc61b1649418a59",
+  "seven-integrations": "03ddfd83f33d4ca2",
+  "product-analytics": "4d826a2fb1c2395d",
+  "sim-and-cloud-calls": "0c8a11bc8e43c3ac",
+  "factory-machines": "0f4b4700932893c9",
+  "default": "3280664a9b7a59df",
+  "haloyte": "dab34db8ffa0a063"
 }
