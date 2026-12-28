@@ -18,4 +18,4 @@ Standards: schema.org, llms.txt spec
 /* IDENTITY */
 Engineer working across AI, data, mobile, servers and factory machines.
 Flutter pub.dev package author. B.Tech IT (AI & Data Science).
-Not the Bollywood singer, not the politician — the software engineer, @vishalxtyagi.
+The software engineer, @vishalxtyagi.

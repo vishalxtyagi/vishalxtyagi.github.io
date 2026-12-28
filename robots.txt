@@ -1,13 +1,3 @@
-# Codelab step redirect stubs (<meta name="robots" content="noindex"> on every
-# /codelabs/<slug>/step-N page, see src/pages/codelabs/[slug]/[step].astro) and
-# /decisions (an Astro.redirect() stub Astro itself marks noindex) are noncanonical
-# pages that still resolve to a real 200 and so still get crawled -- the meta tag
-# stops indexing but not the crawl itself. Disallow reinforces that for crawlers
-# that honor robots.txt but might not parse the meta tag, and is repeated per
-# User-agent block below since a bot with its own named group ignores `User-agent:
-# *` entirely (see check_site.py's find_noindexed_in_sitemap docstring for the
-# same gap on the sitemap side, which this does not fix -- that needs an
-# astro.config.mjs sitemap({filter}) edit, a Fixed file, human-approved only).
 User-agent: *
 Allow: /
 Disallow: /codelabs/*/step-*
@@ -44,17 +34,11 @@ Allow: /
 Disallow: /codelabs/*/step-*
 Disallow: /decisions
 
-# Google-Extended governs Gemini/Bard grounding and training use of this
-# content -- a separate opt-in from Googlebot's own indexing (already
-# covered by the wildcard group above), so it needs its own explicit group.
 User-agent: Google-Extended
 Allow: /
 Disallow: /codelabs/*/step-*
 Disallow: /decisions
 
-# OAI-SearchBot powers ChatGPT's live search citations -- distinct purpose
-# from GPTBot above (which OpenAI uses for model training), so it gets its
-# own group rather than being assumed covered by the GPTBot one.
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /codelabs/*/step-*
